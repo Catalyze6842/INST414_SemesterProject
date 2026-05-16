@@ -1,0 +1,8 @@
+                   precision    recall  f1-score   support
+
+    International       0.97      0.99      0.98       821
+Non-International       0.99      0.98      0.98       941
+
+         accuracy                           0.98      1762
+        macro avg       0.98      0.98      0.98      1762
+     weighted avg       0.98      0.98      0.98      1762

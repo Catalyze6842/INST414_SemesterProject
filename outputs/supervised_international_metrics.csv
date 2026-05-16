@@ -1,0 +1,3 @@
+task,version,accuracy,macro_f1,n_rows,international_share
+Predict International vs Non-International,baseline_leaky,0.9835414301929626,0.9834827753514572,8807,0.4658794141024185
+Predict International vs Non-International,no_leakage,0.9511918274687855,0.9510752771492628,8807,0.4658794141024185

@@ -1,0 +1,51 @@
+feature,coefficient_toward_international,direction
+text__movies,9.742730115,toward_international
+text__shows,5.738662481027311,toward_international
+cat__country_Hong Kong,1.704091984838753,toward_international
+num__num_genres,1.4654707196025145,toward_international
+cat__rating_TV-14,1.4473529292559058,toward_international
+cat__country_Egypt,1.4067637673601159,toward_international
+cat__rating_TV-MA,1.3598496932337836,toward_international
+cat__country_Turkey,1.236134201237417,toward_international
+"cat__country_Hong Kong, China",1.1921741400661052,toward_international
+text__documentaries,1.1880710953214626,toward_international
+cat__country_Thailand,1.1667336644894577,toward_international
+cat__country_Philippines,1.134572516,toward_international
+cat__rating_NR,1.0979972973748873,toward_international
+cat__country_Spain,1.0766780395410118,toward_international
+"cat__country_France, Belgium",1.0448732051576282,toward_international
+cat__country_China,0.9805783387670929,toward_international
+cat__country_Singapore,0.9743756411172807,toward_international
+"cat__country_China, Hong Kong",0.9548915800760556,toward_international
+text__brutal,0.9525946306793266,toward_international
+text__attempt,0.9216085094155855,toward_international
+text__company,0.9123786997079963,toward_international
+cat__rating_TV-PG,0.9088134571258965,toward_international
+cat__country_South Korea,0.8820441680597602,toward_international
+text__mother,0.8599050658844616,toward_international
+cat__country_Taiwan,0.855351501,toward_international
+text__independent,-7.945872339,toward_non_international
+text__crime,-4.527086312,toward_non_international
+text__children,-4.483823397,toward_non_international
+cat__country_United States,-4.237700251,toward_non_international
+text__comedies,-3.807239833,toward_non_international
+text__romantic,-3.539535466,toward_non_international
+text__sports,-3.136739159,toward_non_international
+text__british,-2.857412938,toward_non_international
+text__classic,-2.773438734,toward_non_international
+text__horror,-2.745575296,toward_non_international
+text__stand,-2.323974075,toward_non_international
+cat__rating_TV-Y7,-2.287240821,toward_non_international
+"cat__country_United States, Canada",-2.265761056,toward_non_international
+text__kids,-2.242454534,toward_non_international
+text__comedy,-2.185807301,toward_non_international
+text__lgbtq,-2.17685082,toward_non_international
+cat__rating_TV-Y,-2.052644367,toward_non_international
+text__docuseries,-1.999785429,toward_non_international
+text__teen,-1.9354006,toward_non_international
+text__family,-1.9272487,toward_non_international
+"cat__country_Canada, United States",-1.876184875,toward_non_international
+text__mysteries,-1.840503054,toward_non_international
+text__adventure,-1.833617686,toward_non_international
+text__cult,-1.827518537,toward_non_international
+"cat__country_United States, United Kingdom",-1.785041675,toward_non_international
